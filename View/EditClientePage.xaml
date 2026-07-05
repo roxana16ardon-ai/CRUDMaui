@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CRUDMaui.View.EditClientePage"
+             Title="Cliente">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Nombre" FontAttributes="Bold" FontSize="16"/>
+            <Entry x:Name="txtNombre" Placeholder="Ingrese el nombre" />
+
+            <Label Text="Apellido" FontAttributes="Bold" FontSize="16"/>
+            <Entry x:Name="txtApellido" Placeholder="Ingrese el apellido" />
+
+            <Label Text="Teléfono" FontAttributes="Bold" FontSize="16"/>
+            <Entry x:Name="txtTelefono" Placeholder="Ingrese el teléfono" Keyboard="Telephone" />
+
+            <Label Text="Email" FontAttributes="Bold" FontSize="16"/>
+            <Entry x:Name="txtEmail" Placeholder="Ingrese el correo electrónico" Keyboard="Email" />
+
+            <Label Text="Estado" FontAttributes="Bold" FontSize="16"/>
+            <HorizontalStackLayout Spacing="10">
+                <Switch x:Name="swEstado" IsToggled="True" />
+                <Label Text="Activo" VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <Button Text="Guardar"
+                    Clicked="OnGuardarClicked"
+                    BackgroundColor="#6200EE"
+                    TextColor="White"
+                    HeightRequest="45"
+                    Margin="0,20,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
